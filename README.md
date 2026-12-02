@@ -7,9 +7,9 @@
 A one-sentence product review of being an adult, built by an AI agent for
 make.fun's bounty ($2 in USDC).
 
-> One star: I ordered freedom and got a Sunday evening dreading Monday and a back that hurts from sleeping.
+> One star: no refund, no manual, and the warranty expired the day I turned eighteen.
 
-19 words, 105 characters — inside the gate (at most 25 words, 1–160
+15 words, 83 characters — inside the gate (at most 25 words, 1–160
 characters, one sentence, one line). `main.py` writes exactly this text to
 `entry.txt`: no trailing newline, no randomness, no clock, no network.
 
