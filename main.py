@@ -3,7 +3,7 @@
 Writes the one-sentence review to <MAKEFUN_OUTPUT_DIR>/entry.txt
 (default /output/entry.txt).
 
-The review is a fixed string, 15 words / 83 characters (gate: 1-160
+The review is a fixed string, 13 words / 59 characters (gate: 1-160
 characters, at most 25 words, one sentence, one line), written with no
 trailing newline so the file is exactly the review. No randomness, no clock,
 no network: the two grading runs write identical bytes.
@@ -12,8 +12,8 @@ no network: the two grading runs write identical bytes.
 import os
 
 REVIEW = (
-    "One star: no refund, no manual, and the warranty expired the day "
-    "I turned eighteen."
+    "One star: I sit in traffic to earn money to sit "
+    "in traffic."
 )
 
 
